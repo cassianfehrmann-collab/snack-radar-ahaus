@@ -100,3 +100,11 @@ foods.push(
 );
 const inspiration=document.createElement('p');inspiration.className='muted';inspiration.style.margin='12px 0';inspiration.innerHTML='Rezept-Inspiration (hier vereinfacht und angepasst): <a href="https://www.justataste.com/cottage-cheese-queso-recipe/" target="_blank" rel="noopener">Cottage-Cheese-Queso</a> · <a href="https://www.bhf.org.uk/-/media/images/information-support/heart-matters/2025/hm-spring-2025-publications-page/heart-matters-spring-2025.pdf" target="_blank" rel="noopener">Gemüse-Cottage-Snack & Edamame</a> · <a href="https://www.bccancer.bc.ca/nutrition-site/Documents/high_protein_high_energy_food_choices%20-%20Updated%20Jan%202026.pdf" target="_blank" rel="noopener">Hummus- und Edamame-Snackideen</a>. Nährwerte und Preise sind Schätzungen.';document.querySelector('footer').insertAdjacentElement('beforebegin',inspiration);renderCards();
 </script>
+
+
+<script>
+foods.forEach(x => { x.i = x.i.split(' · ').filter(part => !/\b(?:Eier|Ei)\b/i.test(part)).join(' · '); });
+const listNote = document.querySelector('#list')?.closest('.card')?.querySelector('.muted');
+if (listNote) listNote.textContent = 'Eier hast du zu Hause; sie werden aus der Einkaufsliste weggelassen.';
+renderBag();
+</script>
