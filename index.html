@@ -23,3 +23,15 @@ foods.push(
 );
 renderCards();
 </script>
+
+<script>
+foods=foods.filter(x=>!['tun','tunaCorn','tunaCottage'].includes(x.id));
+bag=bag.filter(id=>!['tun','tunaCorn','tunaCottage'].includes(id));
+foods.push(
+{id:'oatSpeku',n:'Spekulatius-Quark mit Hafer',tag:'Süß',k:390,p:32,c:1.35,d:'Quark und Hafer verrühren, Spekulatius darüberbröseln. Zimt ist Vorrat.',i:'Magerquark × 200 g · Haferflocken × 25 g · Spekulatius × 2 Stück',cold:1},
+{id:'overnightOats',n:'Schoko-Bananen-Overnight-Oats',tag:'Süß',k:420,p:28,c:1.45,d:'Hafer, Skyr und Banane am Abend mischen; Kakao aus dem Vorrat dazu.',i:'Haferflocken × 35 g · Skyr × 150 g · Banane × ½',cold:1},
+{id:'appleSpeku',n:'Apfel-Spekulatius-Skyr',tag:'Süß',k:330,p:24,c:1.55,d:'Apfel und zerbröselte Spekulatius auf Skyr geben; nach Geschmack süßen.',i:'Skyr × 200 g · Apfel × ½ · Spekulatius × 2 Stück',cold:1},
+{id:'oatCookie',n:'Hafer-Bananen-Kekschen',tag:'Süß',k:360,p:12,c:.75,d:'Banane zerdrücken, mit Hafer mischen und kleine Häufchen backen; optional Spekulatiusbrösel.',i:'Banane × 1 · Haferflocken × 35 g',cold:0},
+{id:'cocoaOats',n:'Kakao-Erdnuss-Haferbecher',tag:'Süß',k:400,p:21,c:1.25,d:'Hafer mit Milch verrühren, Erdnussmus dazu; Kakao aus dem Vorrat. Warm oder kalt.',i:'Haferflocken × 40 g · Milch × 150 ml · Erdnussmus × 10 g',cold:1}
+); saveBag(); renderCards(); renderBag();
+</script>
